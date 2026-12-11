@@ -1,0 +1,2 @@
+-- Development seed data. Never seed real member data or real payment records.
+-- Seed accounts for admin/moderator testing are added with the admin dashboard (priority 8).

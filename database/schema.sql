@@ -1,0 +1,18 @@
+-- Online Friendship Community — PostgreSQL schema
+--
+-- The schema is defined by the numbered files in database/migrations/,
+-- applied in order by `npm run db:migrate` (from server/). Never edit a
+-- migration that has been applied anywhere; add a new numbered file instead.
+--
+-- One-time local setup (creates the app role and databases):
+--   psql -U postgres -h localhost -f database/local-setup.sql
+-- then, from server/:
+--   npm run db:migrate
+--
+-- Current tables (migration 001):
+--   users                account, role, status (unverified → awaiting_payment → payment_pending → active)
+--   profiles             bio, interests, visibility, photos
+--   verifications        hashed one-time codes for phone/email verification (003)
+--   membership_payments  one-time 100 ETB payments; one confirmed payment per member
+--   audit_logs           append-only record of sensitive actions
+--   schema_migrations    applied migration files (managed by the migration runner)

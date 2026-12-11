@@ -1,0 +1,12 @@
+{
+  "name": "ofc-e2e-tests",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:e2e": "playwright test",
+    "test:e2e:manual": "playwright test --config=playwright.manual.config.js"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}

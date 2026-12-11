@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens. Palette: deep forest green with a warm amber accent
+ * ("Grow together. Succeed together." designs). Component code uses these
+ * names only, so the palette can be changed here in one place.
+ */
+@theme {
+  --font-sans: "Inter Variable", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk Variable", "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+
+  /* Brand green: buttons, links, dark panels. */
+  --color-primary: #0f3d2e;
+  --color-primary-dark: #0a2c21;
+  --color-primary-light: #1a4d3d;
+  --color-primary-soft: #dfefe7;
+  --color-mint: #8fd3b6;
+
+  /* Amber accent: main calls to action, highlights, badges. */
+  --color-secondary: #f5b83d;
+  --color-secondary-dark: #e3a420;
+  --color-secondary-soft: #fdf0d2;
+  --color-secondary-ink: #8a5800;
+
+  --color-background: #f3f5f1;
+  --color-surface: #ffffff;
+  --color-ink: #13201b;
+  --color-muted: #5a6a62;
+  --color-success: #15803d;
+  --color-success-soft: #e8f6ec;
+  --color-warning: #b45309;
+  --color-warning-soft: #fdf3dc;
+  --color-danger: #dc2626;
+  --color-danger-soft: #fef2f2;
+  --color-border: #e1e7e2;
+
+  --radius-card: 1.25rem;
+}
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+  body {
+    @apply bg-background text-ink font-sans antialiased;
+  }
+  h1, h2, h3 {
+    @apply font-display;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-primary;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

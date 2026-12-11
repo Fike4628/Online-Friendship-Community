@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+logs/*
+!logs/.gitkeep
+server/uploads/**/*
+!server/uploads/**/.gitkeep
+database/backups/*
+!database/backups/.gitkeep
+coverage/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local database setup (contains a local password)
+database/local-setup.sql
+test-results/
+playwright-report/
